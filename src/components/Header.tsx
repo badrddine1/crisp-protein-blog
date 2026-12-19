@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { getSiteName } from '@/lib/seo';
+import { BrandLogo } from './BrandLogo';
 
 const NAV_LINKS = [
   { href: '/category/chicken', label: 'Chicken' },
@@ -17,9 +18,7 @@ export function Header() {
     <header className="sticky top-0 z-40 border-b border-stone-200/80 bg-cream/95 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
         <Link href="/" className="flex items-center gap-2.5 group">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-600 text-white font-serif font-bold text-lg shadow-sm group-hover:bg-brand-700 transition-colors">
-            C
-          </span>
+          <BrandLogo className="h-9 w-9 shrink-0 shadow-sm transition-transform duration-200 group-hover:scale-105" />
           <div className="leading-tight">
             <span className="block font-serif text-xl font-bold tracking-tight text-stone-900">
               {siteName}

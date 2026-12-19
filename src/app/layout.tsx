@@ -73,13 +73,14 @@ export const metadata: Metadata = {
       'max-snippet': -1
     }
   },
-  ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
-    ? {
-        verification: {
-          google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
-        }
-      }
-    : {})
+  verification: {
+    ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+      ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
+      : {}),
+    other: {
+      'msvalidate.01': process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION || 'C8EEA61DFD71E5D32BE28ED940FEEC00'
+    }
+  }
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

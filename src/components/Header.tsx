@@ -48,12 +48,6 @@ export function Header() {
           >
             Browse Recipes
           </Link>
-          <Link
-            href="/admin"
-            className="hidden sm:inline-flex rounded-full border border-stone-300 px-3 py-2 text-xs font-medium text-stone-600 hover:border-stone-400 hover:text-stone-900 transition-colors"
-          >
-            Admin
-          </Link>
         </div>
       </div>
 

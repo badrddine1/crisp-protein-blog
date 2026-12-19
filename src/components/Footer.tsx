@@ -24,9 +24,6 @@ export function Footer() {
             <Link href="/sitemap.xml" className="hover:text-white underline underline-offset-4">
               Sitemap
             </Link>
-            <Link href="/admin" className="hover:text-white underline underline-offset-4">
-              CMS Admin
-            </Link>
           </div>
         </div>
 

@@ -56,16 +56,14 @@ async function ensureNeonReady(): Promise<void> {
       await sql`CREATE INDEX IF NOT EXISTS idx_recipes_category ON recipes (category)`;
       await sql`CREATE INDEX IF NOT EXISTS idx_recipes_published_at ON recipes (published_at DESC)`;
 
-      const countRows = await sql`SELECT COUNT(*)::int AS cnt FROM recipes`;
-      const count = Number((countRows[0] as { cnt: number } | undefined)?.cnt || 0);
-      if (count === 0) {
-        for (const recipe of SEED_RECIPES) {
-          await sql`
-            INSERT INTO recipes (slug, category, published_at, payload)
-            VALUES (${recipe.slug}, ${recipe.category}, ${recipe.publishedAt}, ${JSON.stringify(recipe)}::jsonb)
-            ON CONFLICT (slug) DO NOTHING
-          `;
-        }
+      // Insert any seed recipes missing from the DB (new articles added in code).
+      // Existing rows are never overwritten, so reader ratings and admin edits persist.
+      for (const recipe of SEED_RECIPES) {
+        await sql`
+          INSERT INTO recipes (slug, category, published_at, payload)
+          VALUES (${recipe.slug}, ${recipe.category}, ${recipe.publishedAt}, ${JSON.stringify(recipe)}::jsonb)
+          ON CONFLICT (slug) DO NOTHING
+        `;
       }
     })().catch((err) => {
       neonInitPromise = null;

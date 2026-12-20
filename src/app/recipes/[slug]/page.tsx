@@ -63,7 +63,12 @@ export default async function RecipeDetailPage({
   if (!recipe) notFound();
 
   const category = getCategoryBySlug(recipe.category);
-  const related = allRecipes.filter((r) => r.slug !== recipe.slug).slice(0, 3);
+  // Internal linking: same-category recipes first, then newest others
+  const others = allRecipes.filter((r) => r.slug !== recipe.slug);
+  const related = [
+    ...others.filter((r) => r.category === recipe.category),
+    ...others.filter((r) => r.category !== recipe.category)
+  ].slice(0, 3);
   const siteUrl = getSiteUrl();
 
   const recipeJsonLd = buildRecipeJsonLd(recipe);

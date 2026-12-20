@@ -72,7 +72,12 @@ export function RecipeInteractiveCard({ recipe }: { recipe: Recipe }) {
               {recipe.title}
             </h2>
             <p className="mt-1 text-sm text-stone-600">
-              By {recipe.author} &bull; &#9733; {rating.toFixed(1)} ({ratingCount} ratings)
+              By {recipe.author}
+              {ratingCount > 0 ? (
+                <>
+                  {' '}&bull; &#9733; {rating.toFixed(1)} ({ratingCount} ratings)
+                </>
+              ) : null}
             </p>
           </div>
 

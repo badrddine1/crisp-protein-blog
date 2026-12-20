@@ -33,9 +33,13 @@ export function RecipeCard({ recipe, priority = false }: { recipe: Recipe; prior
           >
             {recipe.category.replace('-', ' & ')}
           </Link>
-          <span aria-label={`Rated ${recipe.ratingValue} out of 5`}>
-            &#9733; {recipe.ratingValue.toFixed(1)} ({recipe.ratingCount})
-          </span>
+          {recipe.ratingCount > 0 ? (
+            <span aria-label={`Rated ${recipe.ratingValue} out of 5`}>
+              &#9733; {recipe.ratingValue.toFixed(1)} ({recipe.ratingCount})
+            </span>
+          ) : (
+            <span className="font-semibold text-sage-700">New</span>
+          )}
         </div>
 
         <h3 className="mt-2 font-serif text-lg font-bold leading-snug text-stone-900 group-hover:text-brand-600 transition-colors">

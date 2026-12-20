@@ -554,5 +554,109 @@ export const SEED_RECIPES: Recipe[] = [
     seoDescription: 'Sear steakhouse-quality air fryer garlic butter steak bites in 8 minutes with 48g protein per serving. Includes exact cook times, macros, and reheating tips.',
     focusKeyword: 'air fryer garlic butter steak bites',
     featured: true
+  },
+  {
+    id: 'rec-cottage-cheese-bagels',
+    slug: 'air-fryer-cottage-cheese-bagels',
+    title: 'Air Fryer Cottage Cheese Bagels (2 Ingredients, No Yeast)',
+    shortTitle: 'Cottage Cheese Bagels',
+    excerpt: 'Soft, chewy air fryer cottage cheese bagels made with just cottage cheese and self-rising flour. No yeast, no rise time, 11g protein each, and ready in 25 minutes.',
+    intro: 'These air fryer cottage cheese bagels need only two main ingredients and zero rise time. The cottage cheese supplies the moisture and gentle acidity that activate the baking powder in self-rising flour, so the dough puffs in the air fryer without yeast. Each bagel delivers 11g of protein for 185 calories, about one-third fewer calories than a medium bakery bagel with similar protein, and they freeze beautifully for grab-and-go breakfasts all week.',
+    whyItWorks: [
+      'Cottage cheese adds moisture, protein, and mild acidity that reacts with the baking powder in self-rising flour, giving lift with no yeast and no proofing.',
+      'Cooking at 330°F instead of 400°F lets the center bake through before the egg-washed top over-browns, since the air fryer fan colors the surface very quickly.',
+      'An egg wash creates a glossy bakery-style crust and glues the everything seasoning in place so it does not blow around the basket.',
+      'Baking to an internal temperature of 200°F and cooling for 10 minutes is what prevents the gummy center most no-yeast bagels suffer from.'
+    ],
+    category: 'breakfast',
+    tags: ['cottage cheese bagels', 'air fryer breakfast', 'no yeast bagels', 'high protein breakfast', 'meal prep breakfast'],
+    image: '/images/recipes/cottage-cheese-bagels.jpg',
+    imageAlt: 'Golden air fryer cottage cheese bagels topped with everything bagel seasoning on a cooling rack, one sliced open showing a soft crumb',
+    prepMinutes: 10,
+    cookMinutes: 15,
+    totalMinutes: 25,
+    servings: 4,
+    airFryerTempF: 330,
+    airFryerTempC: 165,
+    difficulty: 'Easy',
+    mealPrepDays: 4,
+    reheatInstructions: 'Store in an airtight container in the fridge for up to 4 days or freeze sliced for up to 3 months. Reheat cut-side up in the air fryer at 350°F (175°C) for 3 minutes, or 5 minutes from frozen.',
+    nutrition: {
+      calories: 185,
+      protein: 11,
+      carbs: 27,
+      fat: 4,
+      fiber: 1,
+      sodiumMg: 690
+    },
+    ingredients: [
+      { amount: 1, unit: 'cup (226 g)', item: '2% low-fat cottage cheese', note: 'small curd; drain off any pooled liquid' },
+      { amount: 1, unit: 'cup (125 g)', item: 'self-rising flour', note: 'plus 1 to 3 tbsp for dusting' },
+      { amount: 1, unit: 'large', item: 'egg', note: 'beaten, for egg wash' },
+      { amount: 1, unit: 'tbsp', item: 'everything bagel seasoning' },
+      { amount: null, unit: '', item: 'avocado oil spray', note: 'for the basket' }
+    ],
+    steps: [
+      {
+        title: 'Preheat the Air Fryer',
+        instruction: 'Preheat your air fryer to 330°F (165°C) for 3 minutes. Line the basket with perforated parchment and mist it lightly with avocado oil spray.'
+      },
+      {
+        title: 'Mix the 2-Ingredient Dough',
+        instruction: 'Stir the cottage cheese and self-rising flour together in a bowl with a spatula until shaggy. Turn the dough onto a lightly floured surface and knead for about 1 minute until smooth and only slightly tacky.',
+        tip: 'If the dough sticks to your hands, knead in extra flour 1 tablespoon at a time, up to 3 tablespoons. For a smoother crumb, blend the cottage cheese for 15 seconds before mixing.'
+      },
+      {
+        title: 'Shape 4 Bagels',
+        instruction: 'Divide the dough into 4 equal pieces of about 88 g each. Roll each piece into an 8-inch rope, then join the ends into a ring and pinch firmly to seal.'
+      },
+      {
+        title: 'Egg Wash and Season',
+        instruction: 'Brush the tops and sides with beaten egg, then sprinkle generously with everything bagel seasoning and press it in lightly with your fingertips.'
+      },
+      {
+        title: 'Air Fry Until 200°F Inside',
+        instruction: 'Place the bagels in the basket with at least 1 inch between them (cook in 2 batches if your basket is under 5 quarts). Air fry for 13 to 15 minutes until deep golden and an instant-read thermometer reads 200°F (93°C) in the thickest part.',
+        tip: 'For browner bottoms, flip the bagels for the final 2 minutes.'
+      },
+      {
+        title: 'Cool Before Slicing',
+        instruction: 'Transfer to a wire rack and cool for 10 minutes before slicing so the crumb finishes setting and does not turn gummy.'
+      }
+    ],
+    proTips: [
+      'No self-rising flour? Whisk 1 cup (125 g) all-purpose flour with 1 1/2 tsp baking powder and 1/4 tsp fine salt.',
+      'Very watery cottage cheese makes sticky dough. Drain it in a fine-mesh sieve for 5 minutes first.',
+      'For a 30g+ protein breakfast, fill a bagel with 2 scrambled eggs or pair it with our air fryer cottage cheese egg bites.',
+      'Swap the topping for sesame seeds, shredded parmesan, or cinnamon sugar (skip the garlic) for easy variations.'
+    ],
+    faqs: [
+      {
+        question: 'Why are my cottage cheese bagels gummy inside?',
+        answer: 'They are usually underbaked or sliced while hot. Cook until the center reaches 200°F (93°C), then cool for 10 minutes on a rack. Watery cottage cheese can also cause a dense, gummy crumb, so drain it first.'
+      },
+      {
+        question: 'Can I use all-purpose flour instead of self-rising flour?',
+        answer: 'Yes. Mix 1 cup (125 g) all-purpose flour with 1 1/2 teaspoons baking powder and 1/4 teaspoon salt. Without the baking powder, the bagels will not rise.'
+      },
+      {
+        question: 'Can you taste the cottage cheese?',
+        answer: 'Not really. Once baked, the cottage cheese melts into the dough and gives a mild tang similar to a sourdough or Greek yogurt bagel.'
+      },
+      {
+        question: 'Can I freeze air fryer cottage cheese bagels?',
+        answer: 'Yes. Cool completely, slice, and freeze in a zip-top bag for up to 3 months. Reheat straight from frozen at 350°F (175°C) for about 5 minutes.'
+      }
+    ],
+    ratingValue: 0,
+    ratingCount: 0,
+    views: 0,
+    author: 'Chef Maya Lin, RD',
+    publishedAt: '2026-12-20T19:30:00Z',
+    updatedAt: '2026-12-20T19:30:00Z',
+    seoTitle: 'Air Fryer Cottage Cheese Bagels (2 Ingredients, No Yeast)',
+    seoDescription: 'Soft, chewy air fryer cottage cheese bagels with just 2 ingredients, no yeast, and no rise time. 11g protein each, ready in 25 minutes, freezer-friendly.',
+    focusKeyword: 'air fryer cottage cheese bagels',
+    featured: false
   }
 ];

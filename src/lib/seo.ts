@@ -86,13 +86,18 @@ export function buildRecipeJsonLd(recipe: Recipe) {
       text: step.instruction,
       url: `${siteUrl}/recipes/${recipe.slug}#step-${i + 1}`
     })),
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: recipe.ratingValue,
-      ratingCount: recipe.ratingCount,
-      bestRating: 5,
-      worstRating: 1
-    }
+    // Only emit ratings backed by real reader votes (Google structured data policy)
+    ...(recipe.ratingCount > 0
+      ? {
+          aggregateRating: {
+            '@type': 'AggregateRating',
+            ratingValue: recipe.ratingValue,
+            ratingCount: recipe.ratingCount,
+            bestRating: 5,
+            worstRating: 1
+          }
+        }
+      : {})
   };
 }
 

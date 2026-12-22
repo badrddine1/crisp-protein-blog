@@ -290,7 +290,7 @@ export function AdminDashboard({
             <input
               value={imageUrl}
               onChange={(e) => setImageUrl(e.target.value)}
-              placeholder="https://pub-5c7731729b5446a78886b7e14a6e060c.r2.dev/recipes/..."
+              placeholder="https://images.mealmasterpiece.com/recipes/..."
               className="w-full rounded-xl border border-stone-300 bg-white px-3.5 py-2 text-xs"
             />
             <input

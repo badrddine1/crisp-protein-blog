@@ -69,7 +69,10 @@ async function ensureNeonReady(): Promise<void> {
             UPDATE recipes
             SET payload = jsonb_set(payload, '{image}', to_jsonb(${recipe.image}::text))
             WHERE slug = ${recipe.slug}
-              AND payload->>'image' LIKE '/images/recipes/%'
+              AND (
+                payload->>'image' LIKE '/images/recipes/%'
+                OR payload->>'image' LIKE 'https://pub-5c7731729b5446a78886b7e14a6e060c.r2.dev/%'
+              )
           `;
         }
       }

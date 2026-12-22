@@ -658,5 +658,119 @@ export const SEED_RECIPES: Recipe[] = [
     seoDescription: 'Soft, chewy air fryer cottage cheese bagels with just 2 ingredients, no yeast, and no rise time. 11g protein each, ready in 25 minutes, freezer-friendly.',
     focusKeyword: 'air fryer cottage cheese bagels',
     featured: false
+  },
+  {
+    id: 'rec-naked-chicken-tenders',
+    slug: 'naked-air-fryer-chicken-tenders',
+    title: 'Crispy Naked Air Fryer Chicken Tenders (No Breading)',
+    shortTitle: 'Naked Chicken Tenders',
+    excerpt: 'Ultra-juicy, golden naked air fryer chicken tenders with zero breading, 42g protein, and just 2g carbs per serving. Ready in 10 minutes at 400°F for effortless weekly meal prep.',
+    intro: 'These naked air fryer chicken tenders deliver golden, smoky, caramelized edges and tender white meat in just 10 minutes—without a speck of flour, breadcrumbs, or deep-frying oil. By patting the tenderloins completely dry, coating them in high-smoke-point avocado oil and a bold smoked paprika herb rub, and pulling them right at 165°F, you get 42g of lean protein for only 295 calories and 2g net carbs. They hold their juiciness for 4 days in the fridge, making them the ultimate high-protein anchor for salads, wraps, and grain bowls.',
+    whyItWorks: [
+      'Patting the chicken tenderloins bone-dry removes surface water so the 400°F convection fan browns and crisps the seasoned exterior immediately instead of steaming the meat.',
+      'Avocado oil (500°F smoke point) adheres the dry spice rub cleanly without burning and creates a thin roasted crust that mimics light breading with zero carbs.',
+      'High-heat, short-time cooking (8 to 10 minutes at 400°F) sears the outside fast while keeping the delicate tenderloin interior juicy—overcooking past 175°F is what turns lean tenders rubbery.',
+      'Pulling out the tough white sinew tendon with a fork and paper towel before seasoning guarantees fork-tender bites and keeps the tenders from curling unevenly in the basket.'
+    ],
+    category: 'chicken',
+    tags: [
+      'naked air fryer chicken tenders',
+      'no breading chicken tenders',
+      'high protein meal prep',
+      'low carb air fryer chicken',
+      'gluten free chicken tenders'
+    ],
+    image: '/images/recipes/naked-air-fryer-chicken-tenders.jpg',
+    imageAlt: 'Golden caramelized naked air fryer chicken tenders with smoked paprika herb crust on parchment over a ceramic platter beside creamy garlic herb Greek yogurt dip and fresh lemon',
+    prepMinutes: 5,
+    cookMinutes: 10,
+    totalMinutes: 15,
+    servings: 4,
+    airFryerTempF: 400,
+    airFryerTempC: 205,
+    difficulty: 'Easy',
+    mealPrepDays: 4,
+    reheatInstructions: 'Store cooled tenders in an airtight glass container in the refrigerator for up to 4 days (or freeze flat for up to 2 months). Reheat in the air fryer at 360°F (182°C) for 3 to 4 minutes—just until warmed through—so the outside re-crisps without drying the center.',
+    nutrition: {
+      calories: 295,
+      protein: 42,
+      carbs: 2,
+      fat: 9,
+      fiber: 1,
+      sodiumMg: 590
+    },
+    ingredients: [
+      { amount: 2, unit: 'lbs (907 g)', item: 'chicken breast tenderloins', note: 'about 12 to 14 tenders, tendons removed' },
+      { amount: 1.5, unit: 'tbsp', item: 'avocado oil', note: 'or light olive oil' },
+      { amount: 1.5, unit: 'tsp', item: 'smoked paprika', note: 'for deep golden color and smoky sear' },
+      { amount: 1, unit: 'tsp', item: 'garlic powder' },
+      { amount: 1, unit: 'tsp', item: 'onion powder' },
+      { amount: 0.75, unit: 'tsp', item: 'dried oregano or Italian seasoning' },
+      { amount: 1.25, unit: 'tsp', item: 'kosher salt' },
+      { amount: 0.5, unit: 'tsp', item: 'freshly cracked black pepper' },
+      { amount: 1, unit: 'tbsp', item: 'fresh lemon juice', note: 'optional, squeezed right after cooking for brightness' }
+    ],
+    steps: [
+      {
+        title: 'Preheat & Trim Tendons',
+        instruction: 'Preheat your air fryer to 400°F (205°C) for 3 minutes. If your chicken tenderloins have the white sinew tendon sticking out, slip the tines of a fork around the tendon, grip the end with a paper towel, and pull gently while sliding the fork down to remove it cleanly.',
+        tip: 'Preheating the basket gives the bottom of the tenders an instant sear the moment they hit the grates.'
+      },
+      {
+        title: 'Pat Bone-Dry',
+        instruction: 'Lay the tenderloins on paper towels and blot both sides thoroughly until the surface feels dry to the touch. Skipping this step causes steam and pale, soft chicken.'
+      },
+      {
+        title: 'Coat with Oil & Spice Rub',
+        instruction: 'Whisk the smoked paprika, garlic powder, onion powder, dried oregano, kosher salt, and black pepper in a small bowl. Place the dry chicken tenders in a large bowl, drizzle with avocado oil, toss to coat evenly, then sprinkle the spice rub over top and toss until every tender is uniformly seasoned.'
+      },
+      {
+        title: 'Arrange in a Single Layer',
+        instruction: 'Place the seasoned chicken tenders in the preheated air fryer basket in a single layer with space between each piece for hot air circulation. Cook in 2 batches if your basket is under 6 quarts so nothing overlaps.'
+      },
+      {
+        title: 'Air Fry at 400°F & Flip Halfway',
+        instruction: 'Air fry at 400°F (205°C) for 5 minutes, flip each tender with tongs, and cook for 3 to 5 minutes more until the edges are deeply golden and an instant-read thermometer inserted into the thickest tender reads 165°F (74°C).',
+        tip: 'Thin tenders finish in 8 minutes; thicker 2.5-ounce tenders take the full 10 minutes. Always check early with a digital thermometer.'
+      },
+      {
+        title: 'Rest 3 Minutes Before Serving',
+        instruction: 'Transfer the tenders to a plate, squeeze fresh lemon juice over top if desired, and rest for 3 minutes so the juices redistribute. Serve warm with Greek yogurt ranch, honey mustard, or pack into 4-day meal prep containers.'
+      }
+    ],
+    proTips: [
+      'Do not use aerosol cooking spray with soy lecithin directly on nonstick air fryer baskets—tossing the chicken in 1 1/2 tablespoons of pure avocado oil gives better browning and protects the basket coating.',
+      'Want extra-crispy caramelized edges? Add 1/2 teaspoon of baking powder (aluminum-free) to the dry spice rub to raise surface pH and speed up browning.',
+      'Turn this into a 50g+ protein meal by serving 4 tenders alongside roasted broccoli and a dipping cup of garlic-herb Greek yogurt ranch.',
+      'For spicy Cajun or Buffalo tenders, add 1/2 teaspoon cayenne pepper to the rub or toss the hot cooked tenders in 2 tablespoons of warm Buffalo sauce right before serving.'
+    ],
+    faqs: [
+      {
+        question: 'How long do you cook naked chicken tenders in an air fryer at 400°F?',
+        answer: 'Unbreaded chicken tenderloins take 8 to 10 minutes total at 400°F (205°C), flipped halfway at the 5-minute mark. Pull them as soon as the thickest piece hits 165°F (74°C) on an instant-read thermometer so they stay juicy.'
+      },
+      {
+        question: 'How do you keep unbreaded air fryer chicken tenders juicy instead of dry?',
+        answer: 'Two rules prevent dryness: coat them lightly in oil so the surface seals quickly, and never cook past 165°F internal temperature. Letting them rest 3 minutes after cooking locks the juices inside before slicing.'
+      },
+      {
+        question: 'Can I cook frozen naked chicken tenders in the air fryer?',
+        answer: 'Yes. Place raw frozen unbreaded tenders in a single layer at 380°F (193°C) for 5 minutes to thaw the exterior, brush with oil and the spice rub, then air fry at 400°F (205°C) for 8 to 10 more minutes until they reach 165°F inside.'
+      },
+      {
+        question: 'How do you reheat air fryer chicken tenders for meal prep without drying them out?',
+        answer: 'Skip the microwave, which turns lean chicken rubbery. Reheat in the air fryer at 360°F (182°C) for just 3 to 4 minutes until warmed through—the edges re-crisp while the center stays tender.'
+      }
+    ],
+    ratingValue: 0,
+    ratingCount: 0,
+    views: 0,
+    author: 'Chef Maya Lin, RD',
+    publishedAt: '2026-12-22T11:30:00Z',
+    updatedAt: '2026-12-22T11:30:00Z',
+    seoTitle: 'Crispy Naked Air Fryer Chicken Tenders (No Breading, 10m)',
+    seoDescription: 'Juicy, golden naked air fryer chicken tenders with no breading, 42g protein, and 2g carbs. Ready in 10 minutes at 400°F with exact internal temp & reheat tips.',
+    focusKeyword: 'naked air fryer chicken tenders',
+    featured: false
   }
 ];

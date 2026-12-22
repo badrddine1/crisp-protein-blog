@@ -64,6 +64,14 @@ async function ensureNeonReady(): Promise<void> {
           VALUES (${recipe.slug}, ${recipe.category}, ${recipe.publishedAt}, ${JSON.stringify(recipe)}::jsonb)
           ON CONFLICT (slug) DO NOTHING
         `;
+        if (recipe.image.startsWith('https://')) {
+          await sql`
+            UPDATE recipes
+            SET payload = jsonb_set(payload, '{image}', to_jsonb(${recipe.image}::text))
+            WHERE slug = ${recipe.slug}
+              AND payload->>'image' LIKE '/images/recipes/%'
+          `;
+        }
       }
     })().catch((err) => {
       neonInitPromise = null;

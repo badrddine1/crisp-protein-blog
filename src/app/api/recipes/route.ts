@@ -53,7 +53,7 @@ export async function POST(request: Request) {
       whyItWorks: Array.isArray(body.whyItWorks) && body.whyItWorks.length > 0 ? body.whyItWorks : ['High-protein macro ratio', 'Crispy air fryer texture in minutes'],
       category: body.category,
       tags: Array.isArray(body.tags) ? body.tags : ['air fryer', 'high protein', 'meal prep'],
-      image: body.image?.trim() || 'https://images.mealmasterpiece.com/recipes/honey-garlic-chicken.jpg',
+      image: body.image?.trim() || 'https://images.mealmasterpiece.com/recipes/honey-garlic-chicken.webp',
       imageAlt: body.imageAlt?.trim() || body.title.trim(),
       prepMinutes,
       cookMinutes,

@@ -72,6 +72,7 @@ async function ensureNeonReady(): Promise<void> {
               AND (
                 payload->>'image' LIKE '/images/recipes/%'
                 OR payload->>'image' LIKE 'https://pub-5c7731729b5446a78886b7e14a6e060c.r2.dev/%'
+                OR payload->>'image' LIKE 'https://images.mealmasterpiece.com/recipes/%.jpg'
               )
           `;
         }

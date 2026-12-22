@@ -8,7 +8,19 @@ const nextConfig: NextConfig = {
   images: {
     formats: ['image/avif', 'image/webp'],
     deviceSizes: [480, 640, 750, 828, 1080, 1200, 1600],
-    imageSizes: [16, 32, 48, 64, 96, 128, 256, 384]
+    imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'pub-5c7731729b5446a78886b7e14a6e060c.r2.dev',
+        pathname: '/**'
+      },
+      {
+        protocol: 'https',
+        hostname: 'images.mealmasterpiece.com',
+        pathname: '/**'
+      }
+    ]
   },
   async headers() {
     return [

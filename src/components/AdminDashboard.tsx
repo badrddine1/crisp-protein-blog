@@ -28,6 +28,9 @@ export function AdminDashboard({
   const [title, setTitle] = useState('');
   const [category, setCategory] = useState<RecipeCategorySlug>('chicken');
   const [excerpt, setExcerpt] = useState('');
+  const [imageUrl, setImageUrl] = useState('');
+  const [imageAlt, setImageAlt] = useState('');
+  const [uploadingImage, setUploadingImage] = useState(false);
   const [protein, setProtein] = useState(40);
   const [calories, setCalories] = useState(420);
   const [carbs, setCarbs] = useState(32);
@@ -65,6 +68,39 @@ export function AdminDashboard({
   async function handleLogout() {
     await fetch('/api/admin/login', { method: 'DELETE' });
     setAuthed(false);
+  }
+
+  async function handleImageUpload(e: React.ChangeEvent<HTMLInputElement>) {
+    const file = e.target.files?.[0];
+    if (!file) return;
+
+    setUploadingImage(true);
+    setStatusMsg('Uploading hero image to Cloudflare R2...');
+    try {
+      const formData = new FormData();
+      formData.append('file', file);
+      if (title.trim()) {
+        formData.append('slug', title.trim());
+      }
+      const res = await fetch('/api/upload', {
+        method: 'POST',
+        body: formData
+      });
+      const data = (await res.json()) as { url?: string; error?: string };
+      if (!res.ok || !data.url) {
+        setStatusMsg(`Upload error: ${data.error || 'Could not upload image'}`);
+        return;
+      }
+      setImageUrl(data.url);
+      if (!imageAlt && title.trim()) {
+        setImageAlt(title.trim());
+      }
+      setStatusMsg(`Uploaded hero photo to Cloudflare R2: ${data.url}`);
+    } catch {
+      setStatusMsg('Upload error: Network failure while uploading to Cloudflare R2.');
+    } finally {
+      setUploadingImage(false);
+    }
   }
 
   async function handleCreateRecipe(e: React.FormEvent) {
@@ -105,6 +141,8 @@ export function AdminDashboard({
         category,
         excerpt,
         intro: excerpt,
+        image: imageUrl.trim() || undefined,
+        imageAlt: imageAlt.trim() || title.trim(),
         prepMinutes,
         cookMinutes,
         airFryerTempF,
@@ -123,6 +161,8 @@ export function AdminDashboard({
     setRecipes((prev) => [data.recipe!, ...prev.filter((r) => r.slug !== data.recipe!.slug)]);
     setTitle('');
     setExcerpt('');
+    setImageUrl('');
+    setImageAlt('');
     setStatusMsg(`Published "${data.recipe.title}" and updated sitemap + ISR cache!`);
   }
 
@@ -228,6 +268,44 @@ export function AdminDashboard({
             placeholder="Crispy high-protein air fryer lemon pepper chicken ready in 15 minutes..."
             className="mt-1 w-full rounded-xl border border-stone-300 px-3.5 py-2 text-sm"
           />
+        </div>
+
+        <div className="rounded-2xl border border-stone-200 bg-stone-50/70 p-4 space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <label className="block text-xs font-semibold text-stone-700">
+              Hero Image (Direct Upload to Cloudflare R2)
+            </label>
+            <label className="cursor-pointer rounded-lg bg-stone-900 px-3 py-1.5 text-xs font-semibold text-white hover:bg-brand-600 transition-colors">
+              {uploadingImage ? 'Uploading...' : 'Upload Photo to R2'}
+              <input
+                type="file"
+                accept="image/jpeg,image/png,image/webp,image/avif"
+                onChange={handleImageUpload}
+                disabled={uploadingImage}
+                className="hidden"
+              />
+            </label>
+          </div>
+          <div className="grid gap-3 sm:grid-cols-2">
+            <input
+              value={imageUrl}
+              onChange={(e) => setImageUrl(e.target.value)}
+              placeholder="https://pub-5c7731729b5446a78886b7e14a6e060c.r2.dev/recipes/..."
+              className="w-full rounded-xl border border-stone-300 bg-white px-3.5 py-2 text-xs"
+            />
+            <input
+              value={imageAlt}
+              onChange={(e) => setImageAlt(e.target.value)}
+              placeholder="Descriptive SEO alt text for the photo"
+              className="w-full rounded-xl border border-stone-300 bg-white px-3.5 py-2 text-xs"
+            />
+          </div>
+          {imageUrl && (
+            <div className="overflow-hidden rounded-xl border border-stone-200 bg-white max-w-xs">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={imageUrl} alt={imageAlt || 'Uploaded preview'} className="aspect-video w-full object-cover" />
+            </div>
+          )}
         </div>
 
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-7">

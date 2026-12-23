@@ -772,5 +772,120 @@ export const SEED_RECIPES: Recipe[] = [
     seoDescription: 'Juicy, golden naked air fryer chicken tenders with no breading, 42g protein, and 2g carbs. Ready in 10 minutes at 400°F with exact internal temp & reheat tips.',
     focusKeyword: 'naked air fryer chicken tenders',
     featured: false
+  },
+  {
+    id: 'rec-greek-chicken-bowls',
+    slug: 'air-fryer-greek-chicken-meal-prep-bowls',
+    title: 'Juicy Air Fryer Greek Chicken Meal Prep Bowls (46g Protein)',
+    shortTitle: 'Greek Chicken Bowls',
+    excerpt: 'Charred lemon-oregano air fryer Greek chicken meal prep bowls packed with 46g protein, crisp Mediterranean veggies, fluffy rice, and creamy Greek yogurt tzatziki in 18 minutes.',
+    intro: 'These air fryer Greek chicken meal prep bowls give you restaurant-style souvlaki char without firing up a grill or eating dry reheated chicken on Thursday. Cubed chicken breast tossed in a quick lemon, garlic, olive oil, and dried oregano marinade cooks at 400°F in just 10 minutes for golden caramelized edges and tender centers. Paired with fluffy basmati rice, crisp cucumber-tomato salad, tangy crumbled feta, and a high-protein Greek yogurt tzatziki, each bowl delivers 46g of protein for 475 calories and stays fresh for 4 full workdays.',
+    whyItWorks: [
+      'Cutting chicken breast into uniform 1 1/4-inch cubes doubles the seasoned surface area so every bite gets smoky lemon-oregano char in 10 minutes at 400°F.',
+      'A short 10- to 15-minute lemon marinade flavors the outside brightly without breaking down the muscle fibers—marinating chicken breast in heavy lemon juice overnight turns the texture chalky.',
+      'High-heat air frying (400°F / 205°C) with 1 1/2 tablespoons of olive oil locks in moisture while crisping the edges, and pulling right at 165°F keeps the cubes juicy after reheating.',
+      'Storing the cold cucumber-tomato salad and Greek yogurt tzatziki in a separate cup inside your meal prep container lets you reheat only the chicken and rice so nothing ever turns soggy.'
+    ],
+    category: 'chicken',
+    tags: [
+      'air fryer greek chicken',
+      'greek chicken meal prep bowls',
+      'high protein meal prep',
+      'mediterranean chicken bowls',
+      'healthy air fryer lunch'
+    ],
+    image: 'https://images.mealmasterpiece.com/recipes/greek-chicken-meal-prep-bowls.webp',
+    imageAlt: 'Two glass meal prep bowls filled with herb-charred air fryer Greek chicken bites, fluffy basmati rice, diced cucumber, cherry tomatoes, red onion, crumbled feta, and creamy tzatziki sauce',
+    prepMinutes: 8,
+    cookMinutes: 10,
+    totalMinutes: 18,
+    servings: 4,
+    airFryerTempF: 400,
+    airFryerTempC: 205,
+    difficulty: 'Easy',
+    mealPrepDays: 4,
+    reheatInstructions: 'Pack the cooled Greek chicken and rice in 4 airtight glass containers and keep the cucumber-tomato salad and tzatziki in small lidded cups. Store up to 4 days in the fridge. Reheat the chicken and rice in the air fryer at 360°F (182°C) for 3 minutes (or microwave 60–75 seconds with a splash of water), then top with cold veggies, feta, and tzatziki.',
+    nutrition: {
+      calories: 475,
+      protein: 46,
+      carbs: 31,
+      fat: 12,
+      fiber: 4,
+      sodiumMg: 610
+    },
+    ingredients: [
+      { amount: 2, unit: 'lbs (907 g)', item: 'boneless skinless chicken breasts', note: 'cut into even 1 1/4-inch cubes' },
+      { amount: 1.5, unit: 'tbsp', item: 'extra-virgin olive oil' },
+      { amount: 2, unit: 'tbsp', item: 'fresh lemon juice', note: 'plus 1 tsp grated lemon zest' },
+      { amount: 3, unit: 'cloves', item: 'fresh garlic', note: 'finely minced (or 1 tsp garlic powder)' },
+      { amount: 2, unit: 'tsp', item: 'dried Greek oregano' },
+      { amount: 1, unit: 'tsp', item: 'smoked paprika' },
+      { amount: 1.25, unit: 'tsp', item: 'kosher salt' },
+      { amount: 0.5, unit: 'tsp', item: 'freshly cracked black pepper' },
+      { amount: 2, unit: 'cups', item: 'cooked basmati rice or quinoa', note: '1/2 cup cooked per bowl' },
+      { amount: 1.5, unit: 'cups', item: 'diced English cucumber' },
+      { amount: 1, unit: 'cup', item: 'halved cherry tomatoes' },
+      { amount: 0.25, unit: 'cup', item: 'thinly sliced red onion' },
+      { amount: 0.25, unit: 'cup', item: 'crumbled reduced-fat feta cheese' },
+      { amount: 0.5, unit: 'cup', item: '2% Greek yogurt tzatziki sauce', note: '2 tbsp per bowl' }
+    ],
+    steps: [
+      {
+        title: 'Cube & Toss in Lemon-Oregano Marinade',
+        instruction: 'Pat the chicken breasts dry with paper towels and slice into uniform 1 1/4-inch cubes. Whisk the olive oil, fresh lemon juice, lemon zest, minced garlic, dried oregano, smoked paprika, kosher salt, and black pepper in a large bowl. Toss the chicken until every cube is glossy and coated, and let sit for 10 minutes while you prep the veggies.',
+        tip: 'Do not marinate chicken breast in lemon juice for more than 2 hours—citrus acid starts curing the surface and makes lean chicken mushy.'
+      },
+      {
+        title: 'Preheat Air Fryer to 400°F',
+        instruction: 'Preheat your air fryer to 400°F (205°C) for 3 minutes. A hot basket immediately sears the outside of the chicken cubes for authentic Mediterranean char.'
+      },
+      {
+        title: 'Air Fry Until Golden & 165°F Inside',
+        instruction: 'Arrange the marinated Greek chicken in a single layer in the basket with tiny gaps between pieces (cook in 2 batches if your basket is under 6 quarts). Air fry at 400°F (205°C) for 9 to 11 minutes, shaking the basket halfway through at 5 minutes, until the edges are golden-charred and the largest cube reads 165°F (74°C) on an instant-read thermometer.',
+        tip: 'Pull the basket promptly at 165°F and let the chicken rest 3 minutes so the juices stay locked inside.'
+      },
+      {
+        title: 'Toss the Crisp Mediterranean Salad',
+        instruction: 'While the chicken cooks, combine the diced English cucumber, halved cherry tomatoes, and thinly sliced red onion in a bowl with a tiny pinch of salt and oregano. Keep this chilled and undressed until serving so it stays crisp for 4 days.'
+      },
+      {
+        title: 'Assemble 4 High-Protein Meal Prep Bowls',
+        instruction: 'Divide the cooked basmati rice and warm charred Greek chicken evenly among 4 glass meal prep containers. Add the cucumber-tomato salad, crumbled feta, and a 2-tablespoon cup of creamy Greek yogurt tzatziki alongside a fresh lemon wedge.'
+      }
+    ],
+    proTips: [
+      'Want lower carbs (under 15g net carbs per bowl)? Swap the basmati rice for air-fried cauliflower rice or a bed of crisp romaine lettuce.',
+      'Prefer even juicier dark meat? Boneless skinless chicken thighs work identically—just cook 1 to 2 minutes longer to 175°F internal temperature for ultra-tender results.',
+      'Make a 2-minute homemade tzatziki by stirring 1/2 cup plain 2% Greek yogurt with 3 tablespoons grated squeezed cucumber, 1 teaspoon lemon juice, 1 tablespoon chopped fresh dill, a pinch of garlic powder, and salt.',
+      'Pair leftover Greek chicken bites with warm pita or our crispy naked air fryer chicken tenders marinade rotation to keep weekday lunches exciting.'
+    ],
+    faqs: [
+      {
+        question: 'How long do you cook cubed Greek chicken in an air fryer at 400°F?',
+        answer: 'Uniform 1 1/4-inch chicken breast cubes cook in 9 to 11 minutes at 400°F (205°C), shaken halfway at the 5-minute mark. Check the thickest piece with a digital thermometer and remove it as soon as it reaches 165°F (74°C).'
+      },
+      {
+        question: 'Can I marinate the Greek chicken overnight before air frying?',
+        answer: 'For chicken breast, keep lemon-heavy marinades to 10–60 minutes (maximum 2 hours) so the citrus acid does not turn the exterior chalky. If you want to prep the night before, coat the chicken in olive oil, garlic, oregano, paprika, and salt overnight, then toss in fresh lemon juice right before air frying.'
+      },
+      {
+        question: 'How do you keep Greek chicken meal prep bowls from getting soggy in the fridge?',
+        answer: 'Always let the hot chicken and rice cool for 10 minutes before sealing the lid, and pack the cucumber-tomato salad and tzatziki in separate mini cups inside the container so you only reheat the chicken and rice.'
+      },
+      {
+        question: 'Can I use chicken thighs instead of chicken breasts for Greek bowls?',
+        answer: 'Yes. Boneless skinless chicken thighs stay extra juicy for 4-day meal prep. Cube them the same size and air fry at 400°F for 11 to 13 minutes until they reach 175°F internal temperature.'
+      }
+    ],
+    ratingValue: 0,
+    ratingCount: 0,
+    views: 0,
+    author: 'Chef Maya Lin, RD',
+    publishedAt: '2026-12-23T14:20:00Z',
+    updatedAt: '2026-12-23T14:20:00Z',
+    seoTitle: 'Juicy Air Fryer Greek Chicken Meal Prep Bowls (46g Protein)',
+    seoDescription: 'Make juicy air fryer Greek chicken meal prep bowls in 18 minutes with 46g protein, lemon oregano marinade, crisp veggies, and creamy tzatziki for 4 days.',
+    focusKeyword: 'air fryer greek chicken meal prep bowls',
+    featured: false
   }
 ];
